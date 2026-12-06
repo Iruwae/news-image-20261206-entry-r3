@@ -520,7 +520,7 @@ def main():
     d.rectangle([W - M - 208, 116, W - M, 150], fill=RED)
     d.text((W - M - 198, 119), "DATED STORIES  33", font=SANS_B(13),
            fill=(255, 255, 255))
-    d.text((W - M - 198, 136), "6 CONTINENTS \u00b7 10 FIELDS", font=SANS_B(11),
+    d.text((W - M - 198, 136), "5 CONTINENTS \u00b7 10 FIELDS", font=SANS_B(11),
            fill=(255, 235, 200))
 
     # 3. timeline strip

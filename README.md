@@ -9,7 +9,7 @@ Entry for the [make.fun bounty "Sum up 6 December's world news in one image"](ht
 A broadsheet front page for **Sunday 6 December 2026**: Iran claims five
 tankers ablaze in the Strait of Hormuz, Eisenkot's midnight deadline to oust
 Netanyahu, the Gambia counting its marbles, floods sweeping cars through the
-Azores — plus 29 more dated stories across 6 continents and 10 fields, a
+Azores — plus 29 more dated stories across 5 continents and 10 fields, a
 world map with numbered pins, a UTC timeline, and a date-check box that names
 the big 4–5 December stories deliberately left out.
 
